@@ -1,0 +1,37 @@
+{
+    "master_slip": {
+        "master_slip_id": "MSL-123",
+        "stake": 100.0,
+        "matches": [
+            {
+                "match_id": "MATCH-001",
+                "home_team": "Team A",
+                "away_team": "Team B",
+                "selected_market": {
+                    "market_type": "1X2",
+                    "selection": "Home",
+                    "odds": 1.85
+                },
+                "full_markets": [
+                    {
+                        "market_name": "1X2",
+                        "options": [
+                            {
+                                "selection": "Home",
+                                "odds": 1.85
+                            },
+                            {
+                                "selection": "Draw",
+                                "odds": 3.5
+                            },
+                            {
+                                "selection": "Away",
+                                "odds": 4.2
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
